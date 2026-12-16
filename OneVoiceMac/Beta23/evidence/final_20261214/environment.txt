@@ -1,0 +1,7 @@
+ProductName:		macOS
+ProductVersion:		26.5.2
+BuildVersion:		25F84
+swift-driver version: 1.148.6 Apple Swift version 6.3.2 (swiftlang-6.3.2.1.108 clang-2100.1.1.101)
+Python 3.13.1
+b12556-50518b64c Spark-X2.6-4B-Q4_K_M.gguf
+16:22  up  5:03, 6 users, load averages: 9.82 7.52 6.07

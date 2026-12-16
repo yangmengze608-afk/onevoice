@@ -1,0 +1,12 @@
+{"s":2.3666667402721941e-05,"value":"2026-12-14T08:14:19Z","action":"start"}
+{"s":0.00012274999971850775,"value":"2.3.0 local.onevoice.beta","action":"version"}
+{"s":1.5170070833337377,"value":"{\"input\":\"拖鞋 湿了 换一双\",\"ctx\":[\"鞋怎么了？\"]}","action":"assistRequest"}
+{"s":1.517133625002316,"value":"拖鞋，湿了，换一双。","action":"ruleShown"}
+{"action":"assistRaw","value":"请换一双湿了的拖鞋。","s":2.1953434999995807}
+{"action":"assistLatency","value":"model=0.501 wall=0.678","s":2.1955411250019097}
+{"action":"assistReady","value":"请换一双湿了的拖鞋。","s":2.1956151250014955}
+{"s":3.4193185833355528,"value":"请换一双湿了的拖鞋。","action":"compareShown"}
+{"s":3.4194953750011337,"value":"删除：「拖鞋湿了」；新增：「请」、「湿了的拖鞋」；位置调整：「拖鞋」；去掉 2 处空格。","action":"diffSummary"}
+{"action":"rejectAI","s":4.9058887499995762,"value":""}
+{"action":"assistInvalidated","s":4.9060548750021553,"value":"userRejected"}
+{"s":6.4142172499996377,"action":"end","value":""}

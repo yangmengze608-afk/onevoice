@@ -1,0 +1,8 @@
+{"check": "⌘1 previews the original", "t": 1797236279.057, "status": "等待确认，还没有朗读。", "focus": ["main"], "order": [], "input": null}
+{"check": "Esc returns", "t": 1797236279.442, "status": "已取消，没有朗读。", "focus": ["main"], "order": ["row-original", "row-rule", "ai-slot"], "input": "孙子 生日 礼物 还没买"}
+{"check": "⌘2 previews the rule sentence", "t": 1797236279.787, "status": "等待确认，还没有朗读。", "focus": ["main"], "order": [], "input": null}
+{"check": "⇧⌘G asks AI; result staged", "t": 1797236281.668, "status": "AI 建议已就绪，按 ⌘3 或「打开核对」查看。", "focus": ["row-rule"], "order": ["row-original", "row-rule", "ai-slot"], "input": "孙子 生日 礼物 还没买"}
+{"check": "⌘3 opens the comparison", "t": 1797236282.018, "status": "请对照核对，还没有朗读。", "focus": ["main"], "order": [], "input": null}
+{"check": "Esc in comparison rejects the suggestion", "t": 1797236282.379, "status": "已放弃 AI 建议。你写的内容没有变。", "focus": [null], "order": ["row-original", "row-rule", "ai-slot"], "input": "孙子 生日 礼物 还没买"}
+{"check": "⇧⌘↩ confirms (fixture: no sound)", "t": 1797236284.535, "status": "测试确认（AI 建议）：我还没给孙子买生日礼物。", "focus": [null], "order": ["row-original", "row-rule", "ai-slot"], "input": "孙子 生日 礼物 还没买"}
+{"check": "⇧⌘K cancels AI", "t": 1797236285.249, "status": "已取消 AI。原文和加标点可以直接用。", "focus": ["main"], "order": ["row-original", "row-rule", "ai-slot"], "input": "孙子 生日 礼物 还没买"}

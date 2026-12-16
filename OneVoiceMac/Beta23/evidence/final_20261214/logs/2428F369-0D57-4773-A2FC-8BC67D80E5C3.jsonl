@@ -1,0 +1,9 @@
+{"action":"start","value":"2026-12-14T08:21:38Z","s":7.2500002715969458e-05}
+{"action":"version","value":"2.3.0 local.onevoice.beta","s":0.00026987499950337224}
+{"value":"原文：今天下午三点我想去公园走一走，晒晒太阳，再买一点水果回来","s":0.92144337500212714,"action":"preview"}
+{"action":"confirmed","s":1.6434199166687904,"value":"原文：今天下午三点我想去公园走一走，晒晒太阳，再买一点水果回来"}
+{"action":"audio","s":1.9647662499992293,"value":"2428F369-0D57-4773-A2FC-8BC67D80E5C3.wav"}
+{"action":"routeBefore","s":1.9651589166678605,"value":"MacBook Air扬声器"}
+{"action":"playStarted","s":2.0116664583329111,"value":"duration=6.889886621315193 clock=18117.535323125"}
+{"s":3.6229369583343214,"action":"stopped","value":""}
+{"s":3.6357897500020044,"value":"","action":"end"}

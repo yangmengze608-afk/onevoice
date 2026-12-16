@@ -1,0 +1,24 @@
+PASS normal app, real Spark reachable
+PASS [fragment] input typed; original and rule rows ready
+PASS [fragment] real Spark result staged
+PASS [fragment] compare view with real output
+PASS [fragment] confirmed; audio playing
+PASS [fragment] playback finished; user text still in the input
+PASS [typo] input typed; original and rule rows ready
+PASS [typo] real Spark result staged
+PASS [typo] compare view with real output
+PASS [typo] confirmed; audio playing
+PASS [typo] playback finished; user text still in the input
+PASS [knownfail] input typed; original and rule rows ready
+PASS [knownfail] real Spark result staged
+PASS [knownfail] compare view with real output
+PASS [knownfail] user rejects the changed meaning; original kept, nothing spoken
+PASS stop during real playback
+PASS real Spark + injected 4 s delay: late notice
+PASS real Spark result after 3 s kept
+PASS real path + injected 11 s delay: hard stop at 10 s, original still usable
+PASS Spark busy: AI disabled, rule/original work
+PASS busy cleared + re-check: AI available again
+PASS Spark offline: original path works
+PASS bridge exception: AI failed message, rule path works
+ALL PASS

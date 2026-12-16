@@ -1,0 +1,17 @@
+{"action":"start","s":0.00012691666779574007,"value":"2026-12-14T08:21:04Z"}
+{"action":"version","s":0.00039608333463547751,"value":"2.3.0 local.onevoice.beta"}
+{"action":"assistRequest","value":"{\"input\":\"孙子 生日 礼物 还没买\",\"ctx\":[]}","s":1.848400083334127}
+{"action":"ruleShown","value":"孙子，生日，礼物，还没买。","s":1.8486897500006307}
+{"value":"我还没给孙子买生日礼物。","action":"assistRaw","s":2.8862637499987613}
+{"value":"model=0.817 wall=1.038","action":"assistLatency","s":2.8866207499995653}
+{"value":"我还没给孙子买生日礼物。","action":"assistReady","s":2.886746125001082}
+{"value":"我还没给孙子买生日礼物。","s":4.2598412916668167,"action":"compareShown"}
+{"value":"删除：「还没买」；新增：「我还没给」；位置调整：「买」、「还没」；去掉 3 处空格，调整 1 处标点。","s":4.2606217083339288,"action":"diffSummary"}
+{"value":"AI 建议：我还没给孙子买生日礼物。","s":6.6114249166676018,"action":"confirmed"}
+{"value":"expressionCompleted","s":6.6117214166661142,"action":"assistInvalidated"}
+{"value":"27E16B3A-27BF-487E-B9B8-C14E140B0CC0.wav","s":7.3997078333341051,"action":"audio"}
+{"value":"MacBook Air扬声器","s":7.400151249999908,"action":"routeBefore"}
+{"s":7.5246247083341586,"action":"playStarted","value":"duration=2.441950113378685 clock=18088.79189366667"}
+{"action":"playFinished","value":"peakDBFS=-2.8283367 clock=18091.330947083334","s":10.063662374999694}
+{"action":"routeAfter","value":"MacBook Air扬声器","s":10.064038958331366}
+{"action":"end","value":"","s":10.07324237499779}

@@ -1,0 +1,3 @@
+{"check": "⌘1 previews the original", "t": 1797236444.302, "status": "等待确认，还没有朗读。", "focus": ["main"], "order": [], "input": null}
+{"check": "Esc returns", "t": 1797236444.69, "status": "已取消，没有朗读。", "focus": ["main"], "order": ["row-original", "row-rule", "ai-slot"], "input": "孙子 生日 礼物 还没买"}
+{"check": "⌘2 previews the rule sentence", "t": 1797236445.052, "status": "等待确认，还没有朗读。", "focus": ["main"], "order": [], "input": null}

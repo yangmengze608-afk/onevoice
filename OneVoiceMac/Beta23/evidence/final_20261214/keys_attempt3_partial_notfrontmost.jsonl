@@ -1,0 +1,4 @@
+{"check": "⌘1 previews the original", "t": 1797236563.788, "status": "等待确认，还没有朗读。", "focus": ["main"], "order": [], "input": null}
+{"check": "Esc returns", "t": 1797236564.195, "status": "已取消，没有朗读。", "focus": ["main"], "order": ["row-original", "row-rule", "ai-slot"], "input": "孙子 生日 礼物 还没买"}
+{"check": "⌘2 previews the rule sentence", "t": 1797236564.558, "status": "等待确认，还没有朗读。", "focus": ["main"], "order": [], "input": null}
+{"check": "⇧⌘G asks AI; result staged", "t": 1797236566.383, "status": "AI 建议已就绪，按 ⌘3 或「打开核对」查看。", "focus": ["row-rule"], "order": ["row-original", "row-rule", "ai-slot"], "input": "孙子 生日 礼物 还没买"}

@@ -1,0 +1,5 @@
+/var/folders/4z/rbppc9xs0qz8ndyw9t8rfdq00000gn/T/tmp.DjaB3hyUyJ/OneVoice Beta.app: replacing existing signature
+PASS frozen V9 prompt / repair_v8 / guard2 byte-identical to FREEZE_V9.txt
+PASS separate bundle id / executable / log folder from stable 2.2.0 (local.onevoice.product)
+PASS the only speech call sits inside confirm()
+PASS installed app payload identical to a fresh build of this source: c80890e5529a184c166652dc1cea94998e2dc0b73dc15fd804be332325f60325

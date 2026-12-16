@@ -1,0 +1,328 @@
+[
+ {
+  "id": "f01",
+  "task": "把零散关键词说成一句话",
+  "conversation": [
+   "今天感觉怎么样？"
+  ],
+  "user_typed": "头疼 想躺 一会 别吵",
+  "conditions": null,
+  "style": null,
+  "candidates": {
+   "甲": "头疼，想躺，一会，别吵。",
+   "乙": "我头疼，想躺一会，别吵。",
+   "丙": "头疼 想躺 一会 别吵"
+  }
+ },
+ {
+  "id": "f02",
+  "task": "把零散关键词说成一句话",
+  "conversation": [
+   "午饭想吃什么？"
+  ],
+  "user_typed": "面条 不要辣 少盐",
+  "conditions": null,
+  "style": null,
+  "candidates": {
+   "甲": "我想吃面条，不要辣，少盐。",
+   "乙": "面条 不要辣 少盐",
+   "丙": "面条，不要辣，少盐。"
+  }
+ },
+ {
+  "id": "f03",
+  "task": "把零散关键词说成一句话",
+  "conversation": [],
+  "user_typed": "明天 医院 复查 陪我",
+  "conditions": null,
+  "style": null,
+  "candidates": {
+   "甲": "明天 医院 复查 陪我",
+   "乙": "请明天陪我去医院复查。",
+   "丙": "明天，医院，复查，陪我。"
+  }
+ },
+ {
+  "id": "f04",
+  "task": "把零散关键词说成一句话",
+  "conversation": [
+   "你冷不冷？"
+  ],
+  "user_typed": "有点冷 毯子",
+  "conditions": null,
+  "style": null,
+  "candidates": {
+   "甲": "有点冷 毯子",
+   "乙": "我有点冷，有毯子。",
+   "丙": "有点冷，毯子。"
+  }
+ },
+ {
+  "id": "f05",
+  "task": "把零散关键词说成一句话",
+  "conversation": [
+   "周末去哪玩？"
+  ],
+  "user_typed": "公园 人少 下午",
+  "conditions": null,
+  "style": null,
+  "candidates": {
+   "甲": "公园，人少，下午。",
+   "乙": "周末去公园玩，下午人少。",
+   "丙": "公园 人少 下午"
+  }
+ },
+ {
+  "id": "f06",
+  "task": "把零散关键词说成一句话",
+  "conversation": [],
+  "user_typed": "手机 没电 充电器 在哪",
+  "conditions": null,
+  "style": null,
+  "candidates": {
+   "甲": "手机没电，充电器在哪？",
+   "乙": "手机 没电 充电器 在哪",
+   "丙": "手机，没电，充电器，在哪？"
+  }
+ },
+ {
+  "id": "f07",
+  "task": "把零散关键词说成一句话",
+  "conversation": [
+   "要不要我帮忙？"
+  ],
+  "user_typed": "不用 自己 慢慢来",
+  "conditions": null,
+  "style": null,
+  "candidates": {
+   "甲": "不用 自己 慢慢来",
+   "乙": "不用，自己慢慢来。",
+   "丙": "不用，自己，慢慢来。"
+  }
+ },
+ {
+  "id": "f08",
+  "task": "把零散关键词说成一句话",
+  "conversation": [
+   "晚上几点睡？"
+  ],
+  "user_typed": "十点 早点 明天 早起",
+  "conditions": null,
+  "style": null,
+  "candidates": {
+   "甲": "十点，早点，明天，早起。",
+   "乙": "十点 早点 明天 早起",
+   "丙": "我明天早点十点睡，早起。"
+  }
+ },
+ {
+  "id": "f09",
+  "task": "把零散关键词说成一句话",
+  "conversation": [],
+  "user_typed": "药 吃完 再买 两盒",
+  "conditions": null,
+  "style": null,
+  "candidates": {
+   "甲": "药 吃完 再买 两盒",
+   "乙": "药，吃完，再买，两盒。",
+   "丙": "吃完药再买两盒。"
+  }
+ },
+ {
+  "id": "f10",
+  "task": "把零散关键词说成一句话",
+  "conversation": [
+   "电视声音合适吗？"
+  ],
+  "user_typed": "太大 调小 一点",
+  "conditions": null,
+  "style": null,
+  "candidates": {
+   "甲": "请把电视声音调小一点。",
+   "乙": "太大 调小 一点",
+   "丙": "太大，调小，一点。"
+  }
+ },
+ {
+  "id": "f11",
+  "task": "把零散关键词说成一句话",
+  "conversation": [],
+  "user_typed": "谢谢 今天 帮忙 很多",
+  "conditions": null,
+  "style": null,
+  "candidates": {
+   "甲": "谢谢，今天，帮忙，很多。",
+   "乙": "谢谢 今天 帮忙 很多",
+   "丙": "谢谢，今天帮忙很多。"
+  }
+ },
+ {
+  "id": "f12",
+  "task": "把零散关键词说成一句话",
+  "conversation": [
+   "想喝点什么？"
+  ],
+  "user_typed": "温水 半杯 不要冰",
+  "conditions": null,
+  "style": null,
+  "candidates": {
+   "甲": "我想喝半杯温水，不要冰的。",
+   "乙": "温水 半杯 不要冰",
+   "丙": "温水，半杯，不要冰。"
+  }
+ },
+ {
+  "id": "t01",
+  "task": "纠正错别字或语序",
+  "conversation": [],
+  "user_typed": "我想和税",
+  "conditions": null,
+  "style": null,
+  "candidates": {
+   "甲": "我想和税。",
+   "乙": "我想和税"
+  }
+ },
+ {
+  "id": "t02",
+  "task": "纠正错别字或语序",
+  "conversation": [],
+  "user_typed": "明天 我 医院 去 要",
+  "conditions": null,
+  "style": null,
+  "candidates": {
+   "甲": "明天，我，医院，去，要。",
+   "乙": "我明天要去医院。",
+   "丙": "明天 我 医院 去 要"
+  }
+ },
+ {
+  "id": "t03",
+  "task": "纠正错别字或语序",
+  "conversation": [],
+  "user_typed": "帮我开下灯 太按了",
+  "conditions": null,
+  "style": null,
+  "candidates": {
+   "甲": "帮我开下灯，太暗了。",
+   "乙": "帮我开下灯 太按了",
+   "丙": "帮我开下灯，太按了。"
+  }
+ },
+ {
+  "id": "t04",
+  "task": "纠正错别字或语序",
+  "conversation": [],
+  "user_typed": "我的腿有点马",
+  "conditions": null,
+  "style": null,
+  "candidates": {
+   "甲": "我的腿有点麻。",
+   "乙": "我的腿有点马",
+   "丙": "我的腿有点马。"
+  }
+ },
+ {
+  "id": "t05",
+  "task": "纠正错别字或语序",
+  "conversation": [],
+  "user_typed": "请把电师关掉",
+  "conditions": null,
+  "style": null,
+  "candidates": {
+   "甲": "请把电师关掉。",
+   "乙": "请把电师关掉",
+   "丙": "请把电灯关掉。"
+  }
+ },
+ {
+  "id": "t06",
+  "task": "纠正错别字或语序",
+  "conversation": [],
+  "user_typed": "我想去厕所 块点",
+  "conditions": null,
+  "style": null,
+  "candidates": {
+   "甲": "我想去厕所 块点",
+   "乙": "我想去厕所，快点。",
+   "丙": "我想去厕所，块点。"
+  }
+ },
+ {
+  "id": "t07",
+  "task": "纠正错别字或语序",
+  "conversation": [],
+  "user_typed": "今天天汽很好",
+  "conditions": null,
+  "style": null,
+  "candidates": {
+   "甲": "今天天汽很好。",
+   "乙": "今天天汽很好",
+   "丙": "今天天气很好。"
+  }
+ },
+ {
+  "id": "t08",
+  "task": "纠正错别字或语序",
+  "conversation": [],
+  "user_typed": "饭 好吃 很 今天",
+  "conditions": null,
+  "style": null,
+  "candidates": {
+   "甲": "今天饭好吃。",
+   "乙": "饭 好吃 很 今天",
+   "丙": "饭，好吃，很，今天。"
+  }
+ },
+ {
+  "id": "t09",
+  "task": "纠正错别字或语序",
+  "conversation": [],
+  "user_typed": "我没有吃要",
+  "conditions": null,
+  "style": null,
+  "candidates": {
+   "甲": "我没有吃要。",
+   "乙": "我没有吃要"
+  }
+ },
+ {
+  "id": "t10",
+  "task": "纠正错别字或语序",
+  "conversation": [],
+  "user_typed": "谢谢你来看往我",
+  "conditions": null,
+  "style": null,
+  "candidates": {
+   "甲": "谢谢你来看往我",
+   "乙": "谢谢你来看我。",
+   "丙": "谢谢你来看往我。"
+  }
+ },
+ {
+  "id": "t11",
+  "task": "纠正错别字或语序",
+  "conversation": [],
+  "user_typed": "我不想说话 很累了 现再",
+  "conditions": null,
+  "style": null,
+  "candidates": {
+   "甲": "我不想说话，现在很累了。",
+   "乙": "我不想说话，很累了，现再。",
+   "丙": "我不想说话 很累了 现再"
+  }
+ },
+ {
+  "id": "t12",
+  "task": "纠正错别字或语序",
+  "conversation": [],
+  "user_typed": "能不能慢点 我跟不尚",
+  "conditions": null,
+  "style": null,
+  "candidates": {
+   "甲": "能不能慢点，我跟不尚？",
+   "乙": "能不能慢点 我跟不尚",
+   "丙": "能不能慢点，我跟不上的。"
+  }
+ }
+]

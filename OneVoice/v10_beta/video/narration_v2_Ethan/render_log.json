@@ -1,0 +1,117 @@
+[
+ {
+  "segment": 0,
+  "voice": "Ethan",
+  "model": "qwen3-tts-flash",
+  "chars": 76,
+  "seconds": 6.72,
+  "request_id": "64833ab5-ab65-9857-bb5a-72315d137b39"
+ },
+ {
+  "segment": 1,
+  "voice": "Ethan",
+  "model": "qwen3-tts-flash",
+  "chars": 159,
+  "seconds": 14.55,
+  "request_id": "ce6662b1-036c-9a58-9db3-0b479a59bd30"
+ },
+ {
+  "segment": 2,
+  "voice": "Ethan",
+  "model": "qwen3-tts-flash",
+  "chars": 140,
+  "seconds": 13.54,
+  "request_id": "10b0de7c-0d70-983d-bf74-972f71a9b18a"
+ },
+ {
+  "segment": 3,
+  "voice": "Ethan",
+  "model": "qwen3-tts-flash",
+  "chars": 94,
+  "seconds": 8.61,
+  "request_id": "6625e032-2ba2-9fb3-b345-02f8df5f6970"
+ },
+ {
+  "segment": 4,
+  "voice": "Ethan",
+  "model": "qwen3-tts-flash",
+  "chars": 95,
+  "seconds": 8.08,
+  "request_id": "f44fbe2d-c304-9a5e-9d3b-406fe8da5c8f"
+ },
+ {
+  "segment": 5,
+  "voice": "Ethan",
+  "model": "qwen3-tts-flash",
+  "chars": 124,
+  "seconds": 11.54,
+  "request_id": "5da3833a-399e-93c5-8c8f-c6529e6239fa"
+ },
+ {
+  "segment": 6,
+  "voice": "Ethan",
+  "model": "qwen3-tts-flash",
+  "chars": 81,
+  "seconds": 7.95,
+  "request_id": "1e6f002f-2838-9385-a036-b35e26191289",
+  "note": "re-rendered after ASR check (script wording fix)"
+ },
+ {
+  "segment": 7,
+  "voice": "Ethan",
+  "model": "qwen3-tts-flash",
+  "chars": 105,
+  "seconds": 10.12,
+  "request_id": "0e7e40e4-0b91-94f0-99c6-bb21d1dc3084",
+  "note": "re-rendered after ASR check (script wording fix)"
+ },
+ {
+  "segment": 8,
+  "voice": "Ethan",
+  "model": "qwen3-tts-flash",
+  "chars": 96,
+  "seconds": 9.92,
+  "request_id": "f8bbaf68-9ad1-9153-b140-c87cc5d9a2e9"
+ },
+ {
+  "segment": 9,
+  "voice": "Ethan",
+  "model": "qwen3-tts-flash",
+  "chars": 94,
+  "seconds": 8.29,
+  "request_id": "3efbc284-433a-9364-b019-4b40dd048935"
+ },
+ {
+  "segment": 10,
+  "voice": "Ethan",
+  "model": "qwen3-tts-flash",
+  "chars": 134,
+  "seconds": 13.28,
+  "request_id": "433fa314-6d68-9a8d-a01c-7baf2ce19b1b",
+  "note": "re-rendered after ASR check (script wording fix)"
+ },
+ {
+  "segment": 11,
+  "voice": "Ethan",
+  "model": "qwen3-tts-flash",
+  "chars": 154,
+  "seconds": 13.28,
+  "request_id": "c359fcbf-83ca-98cf-a0ce-5cd30b97c2a1"
+ },
+ {
+  "segment": 12,
+  "voice": "Ethan",
+  "model": "qwen3-tts-flash",
+  "chars": 87,
+  "seconds": 9.48,
+  "request_id": "3e1c3d80-aed3-9830-987c-681d7382e343"
+ },
+ {
+  "segment": 13,
+  "voice": "Ethan",
+  "model": "qwen3-tts-flash",
+  "chars": 140,
+  "seconds": 14.18,
+  "request_id": "9a89b670-a449-9da8-9349-b9958ef1e070"
+ }
+]

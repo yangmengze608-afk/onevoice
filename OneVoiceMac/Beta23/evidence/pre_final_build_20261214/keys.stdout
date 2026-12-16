@@ -1,0 +1,9 @@
+PASS ⌘1 previews the original
+PASS Esc returns
+PASS ⌘2 previews the rule sentence
+PASS ⇧⌘G asks AI; result staged
+PASS ⌘3 opens the comparison
+PASS Esc in comparison rejects the suggestion
+PASS ⇧⌘↩ confirms (fixture: no sound)
+PASS ⇧⌘K cancels AI
+ALL PASS

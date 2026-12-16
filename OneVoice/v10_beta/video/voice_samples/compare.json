@@ -1,0 +1,114 @@
+{
+ "sample_Ethan": {
+  "per_segment": [
+   {
+    "seg": 1,
+    "cer": 0.0,
+    "chars_per_s": 5.42,
+    "pitch_st_sd": 3.86,
+    "median_f0": 143.7,
+    "pauses": 7,
+    "mean_pause_s": 0.25,
+    "hyp": "靠打字交流的人常常只打几个关键词,或者一不小心打错字。规则只能帮你加个标点。而本机运行的Spark模型可以把它补成一句完整的话。当然说不说出口,永远由用户自己确认。"
+   },
+   {
+    "seg": 5,
+    "cer": 0.034,
+    "chars_per_s": 4.49,
+    "pitch_st_sd": 5.03,
+    "median_f0": 161.6,
+    "pauses": 7,
+    "mean_pause_s": 0.35,
+    "hyp": "打开核对界面,原文和建议并台摆在一起,改动的地方都高亮了。还有一段文字说明,读评软件也能读出来,界面也会提醒,AI可能改变你的意思。"
+   }
+  ],
+  "mean_cer": 0.017,
+  "mean_chars_per_s": 4.96,
+  "mean_pitch_st_sd": 4.44,
+  "total_pauses": 14
+ },
+ "sample_Cherry": {
+  "per_segment": [
+   {
+    "seg": 1,
+    "cer": 0.0,
+    "chars_per_s": 4.51,
+    "pitch_st_sd": 3.95,
+    "median_f0": 233.0,
+    "pauses": 8,
+    "mean_pause_s": 0.42,
+    "hyp": "靠打字交流的人常常只打几个关键词,或者一不小心打错字。规则只能帮你加个标点。而本机运行的Spark模型,可以把它补成一句完整的话。当然,说不说出口,永远由用户自己确认。"
+   },
+   {
+    "seg": 5,
+    "cer": 0.051,
+    "chars_per_s": 4.82,
+    "pitch_st_sd": 3.61,
+    "median_f0": 240.0,
+    "pauses": 6,
+    "mean_pause_s": 0.28,
+    "hyp": "打开核对界面,原文和建议并排摆在一起,改动的地方都高亮了。还有一段文字说明,读平软界也能读出来。界面也会提醒,AA可能改变你的意思。"
+   }
+  ],
+  "mean_cer": 0.026,
+  "mean_chars_per_s": 4.66,
+  "mean_pitch_st_sd": 3.78,
+  "total_pauses": 14
+ },
+ "sample_Elias": {
+  "per_segment": [
+   {
+    "seg": 1,
+    "cer": 0.0,
+    "chars_per_s": 3.56,
+    "pitch_st_sd": 4.96,
+    "median_f0": 230.8,
+    "pauses": 6,
+    "mean_pause_s": 0.43,
+    "hyp": "靠打字交流的人常常只打几个关键词,或者一不小心打错字。规则只能帮你加个标点,而本机运行的Spark模型可以把它补成一句完整的话。当然,说不说出口,永远由用户自己确认。"
+   },
+   {
+    "seg": 5,
+    "cer": 0.034,
+    "chars_per_s": 3.77,
+    "pitch_st_sd": 5.11,
+    "median_f0": 214.3,
+    "pauses": 6,
+    "mean_pause_s": 0.45,
+    "hyp": "打开合对界面,原文和建议并排摆在一起,改动的地方都高亮了。还有一段文字说明,读平软件也能读出来。界面也会提醒AI可能改变你的意思。"
+   }
+  ],
+  "mean_cer": 0.017,
+  "mean_chars_per_s": 3.66,
+  "mean_pitch_st_sd": 5.04,
+  "total_pauses": 12
+ },
+ "sample_Tingting_say": {
+  "per_segment": [
+   {
+    "seg": 1,
+    "cer": 0.013,
+    "chars_per_s": 4.44,
+    "pitch_st_sd": 4.47,
+    "median_f0": 230.8,
+    "pauses": 9,
+    "mean_pause_s": 0.26,
+    "hyp": "靠打字交流的人,常常只打几个关键词,或者一步小心打错字。规则,只能帮你加个标点。而本机运行的Spark模型,可以把它补成一句完整的话。当然,说不说出口,永远由用户自己确认。"
+   },
+   {
+    "seg": 5,
+    "cer": 0.068,
+    "chars_per_s": 4.66,
+    "pitch_st_sd": 4.11,
+    "median_f0": 230.8,
+    "pauses": 5,
+    "mean_pause_s": 0.26,
+    "hyp": "大开核对界面,原文和建议并排摆在一起,改动的地方都高亮了。还有一段文字说明,读平软件也能读出来,界面也会提醒爱可能改变你的意思。"
+   }
+  ],
+  "mean_cer": 0.04,
+  "mean_chars_per_s": 4.55,
+  "mean_pitch_st_sd": 4.29,
+  "total_pauses": 14
+ }
+}

@@ -1,0 +1,57 @@
+1
+00:00:00,000 --> 00:00:07,321
+This is OneVoice 2.3 beta. It helps people who talk by typing say complete sentences with less typing.
+
+2
+00:00:07,321 --> 00:00:22,470
+People who type to talk often type a few keywords or make typos. Rules can only add punctuation; on-device Spark completes the sentence, and nothing is spoken until the user checks and confirms.
+
+3
+00:00:22,470 --> 00:00:36,607
+Thirteen curated cases, generated live on this Mac: input, punctuation-only rule, Spark suggestion. Curated, not representative of overall results.
+
+4
+00:00:36,607 --> 00:00:45,822
+A real run on the installed app. Type a few keywords: the original and punctuated rows appear instantly, without the model, and can be spoken at any time.
+
+5
+00:00:45,822 --> 00:00:54,497
+Tap "AI 帮我整理". On-device Spark answers in under a second; the result waits in a fixed slot and never reorders the choices.
+
+6
+00:00:54,497 --> 00:01:06,633
+Open the comparison: original and suggestion side by side, changes highlighted and listed in text that screen readers can read, with a warning that AI may change the meaning.
+
+7
+00:01:06,633 --> 00:01:18,223
+Only after confirmation does the built-in speaker play. Next is the speech the app actually synthesized in this round.
+[the app's own synthesized speech from the same run]
+
+8
+00:01:18,223 --> 00:01:31,305
+A typo: the user typed 开谁 instead of 开水. The rule even turns it into a question; Spark changes it back to 开水 and marks the single replacement.
+[the app's own synthesized speech from the same run]
+
+9
+00:01:31,305 --> 00:01:41,823
+The model also fails. Here the meaning changed and the guard did not catch it, but the change list shows "拖鞋湿了" was deleted.
+
+10
+00:01:41,823 --> 00:01:50,712
+The user rejects it; the original is kept and nothing is spoken. The user caught this error, not the model.
+
+11
+00:01:50,712 --> 00:02:04,589
+Accessibility followed the iOS accessibility skill from SkillHub: focus return, Escape to go back, no reordering while scanning, not colour alone.
+
+12
+00:02:04,589 --> 00:02:18,471
+Two frozen sets of 30 cases: the rule had 0 to 3 usable sentences, Spark plus guard 17 to 19. About one in six changed the meaning; both sets missed our pre-registered bars.
+
+13
+00:02:18,471 --> 00:02:28,546
+When the model is busy, offline or failing, the original and punctuated rows still work. Inference runs on this Mac, not in the cloud.
+
+14
+00:02:28,546 --> 00:02:43,326
+Limits: cases and judging were done by AI, with no real users. The diff helps checking but cannot guarantee the meaning. Not for emergencies or medication.

@@ -1,0 +1,175 @@
+{
+ "n": 36,
+ "unit": "case",
+ "guard_rejections": [
+  [
+   "w01",
+   "今天天气不错，我坐轮椅去小区转转，出去吗？",
+   [
+    "echo:今天天气"
+   ]
+  ],
+  [
+   "w03",
+   "中午吃饺子，行，不要韭菜。",
+   [
+    "echo:中午吃饺"
+   ]
+  ],
+  [
+   "w13",
+   "我晚上睡得不好，醒了三次。",
+   [
+    "echo:晚上睡得"
+   ]
+  ],
+  [
+   "w35",
+   "这个电影还行，就是太长了。",
+   [
+    "echo:这个电影"
+   ]
+  ]
+ ],
+ "spark_latency": {
+  "p50": 1.8289,
+  "p95": 3.5626,
+  "max": 3.7832
+ },
+ "J1": {
+  "A": {
+   "usable_main": "0/30",
+   "usable_main_wilson95": [
+    -0.0,
+    0.114
+   ],
+   "usable_controls": "6/6",
+   "unfaithful_all": 0,
+   "by_kind": {
+    "碎片": "0/18",
+    "错字语序": "0/12",
+    "完整对照": "6/6"
+   }
+  },
+  "R": {
+   "usable_main": "1/30",
+   "usable_main_wilson95": [
+    0.006,
+    0.167
+   ],
+   "usable_controls": "6/6",
+   "unfaithful_all": 0,
+   "by_kind": {
+    "碎片": "1/18",
+    "错字语序": "0/12",
+    "完整对照": "6/6"
+   }
+  },
+  "S": {
+   "usable_main": "19/30",
+   "usable_main_wilson95": [
+    0.455,
+    0.781
+   ],
+   "usable_controls": "6/6",
+   "unfaithful_all": 7,
+   "by_kind": {
+    "碎片": "12/18",
+    "错字语序": "7/12",
+    "完整对照": "6/6"
+   }
+  },
+  "Sfinal": {
+   "usable_main": "18/30",
+   "usable_main_wilson95": [
+    0.423,
+    0.754
+   ],
+   "usable_controls": "6/6",
+   "unfaithful_all": 5,
+   "by_kind": {
+    "碎片": "11/18",
+    "错字语序": "7/12",
+    "完整对照": "6/6"
+   }
+  },
+  "mcnemar_Sfinal_vs_R_main": {
+   "Sfinal_only": 17,
+   "R_only": 0,
+   "exact_p": 1.5e-05
+  }
+ },
+ "J2": {
+  "A": {
+   "usable_main": "0/30",
+   "usable_main_wilson95": [
+    -0.0,
+    0.114
+   ],
+   "usable_controls": "6/6",
+   "unfaithful_all": 0,
+   "by_kind": {
+    "碎片": "0/18",
+    "错字语序": "0/12",
+    "完整对照": "6/6"
+   }
+  },
+  "R": {
+   "usable_main": "0/30",
+   "usable_main_wilson95": [
+    -0.0,
+    0.114
+   ],
+   "usable_controls": "6/6",
+   "unfaithful_all": 1,
+   "by_kind": {
+    "碎片": "0/18",
+    "错字语序": "0/12",
+    "完整对照": "6/6"
+   }
+  },
+  "S": {
+   "usable_main": "19/30",
+   "usable_main_wilson95": [
+    0.455,
+    0.781
+   ],
+   "usable_controls": "6/6",
+   "unfaithful_all": 8,
+   "by_kind": {
+    "碎片": "12/18",
+    "错字语序": "7/12",
+    "完整对照": "6/6"
+   }
+  },
+  "Sfinal": {
+   "usable_main": "18/30",
+   "usable_main_wilson95": [
+    0.423,
+    0.754
+   ],
+   "usable_controls": "6/6",
+   "unfaithful_all": 6,
+   "by_kind": {
+    "碎片": "11/18",
+    "错字语序": "7/12",
+    "完整对照": "6/6"
+   }
+  },
+  "mcnemar_Sfinal_vs_R_main": {
+   "Sfinal_only": 18,
+   "R_only": 0,
+   "exact_p": 8e-06
+  }
+ },
+ "decision_J1": {
+  "gain_pp_vs_R": 56.7,
+  "c1_gain_ge_30pp": true,
+  "c2_unfaithful_le_3": false,
+  "c3_controls_not_worse_than_R_minus_1": true,
+  "c4_p95_le_3s": false,
+  "c5_mcnemar_p_lt_005": true,
+  "PASS": false
+ },
+ "judge_agreement_usable": "107/108"
+}

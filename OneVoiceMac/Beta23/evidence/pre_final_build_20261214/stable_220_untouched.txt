@@ -1,0 +1,5 @@
+Contents/MacOS/OneVoice: OK
+Contents/Info.plist: OK
+Contents/Resources/bridge.py: OK
+Contents/Resources/spark_api.py: OK
+Contents/_CodeSignature/CodeResources: OK

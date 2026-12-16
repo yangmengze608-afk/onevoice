@@ -1,0 +1,10 @@
+PASS ⌘1 previews the original
+PASS Esc returns
+PASS ⌘2 previews the rule sentence
+Traceback (most recent call last):
+  File "~/Desktop/项目思考/科大讯飞/Her Hackathon/#9/OneVoiceMac/Beta23/tests/keys.py", line 16, in <module>
+    R.rec("⌘2 previews the rule sentence", rows); key("escape"); until(lambda r: not find(r, "preview-text"))
+                                                                 ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Desktop/项目思考/科大讯飞/Her Hackathon/#9/OneVoiceMac/Beta23/tests/axlib.py", line 34, in until
+    raise AssertionError("timeout; visible: " + json.dumps([r.get("name") for r in rows if r.get("name")][:90], ensure_ascii=False))
+AssertionError: timeout; visible: ["OneVoice Beta", "OneVoice", "2.3 实验版", "Spark · 测试夹具", "记录一轮", "少打字，说完整 · AI 辅助，你来决定", "确认要说的话", "来源：规则加标点", "取消，回到原位置", "孙子，生日，礼物，还没买。", "确认并朗读", "修改", "Esc 取消 · ⇧⌘E 修改 · ⇧⌘↩ 确认并朗读", "等待确认，还没有朗读。", "停止朗读  ⌘.", "Close", "Full Screen", "Minimize", "OneVoice Beta"]

@@ -1,0 +1,17 @@
+{"action":"start","value":"2026-12-14T08:21:18Z","s":0.00011991666542598978}
+{"action":"version","value":"2.3.0 local.onevoice.beta","s":0.00054629166697850451}
+{"value":"{\"input\":\"请帮我倒杯开谁\",\"ctx\":[]}","s":1.6964553333309595,"action":"assistRequest"}
+{"value":"请帮我倒杯开谁？","s":1.6967143333313288,"action":"ruleShown"}
+{"action":"assistRaw","value":"请帮我倒杯开水。","s":2.4717800833313959}
+{"action":"assistLatency","value":"model=0.529 wall=0.775","s":2.4722267083307088}
+{"action":"assistReady","value":"请帮我倒杯开水。","s":2.4723490833312098}
+{"action":"compareShown","value":"请帮我倒杯开水。","s":3.8024018333308049}
+{"action":"diffSummary","value":"替换：「谁」改为「水」；调整 1 处标点。","s":3.8026523749977059}
+{"s":5.5707715416647261,"value":"AI 建议：请帮我倒杯开水。","action":"confirmed"}
+{"s":5.5710894583316986,"value":"expressionCompleted","action":"assistInvalidated"}
+{"action":"audio","s":5.798574208332866,"value":"97B37EEA-A535-4DDB-83C8-905A09B37133.wav"}
+{"action":"routeBefore","s":5.7988483749977604,"value":"MacBook Air扬声器"}
+{"action":"playStarted","s":5.84614854166648,"value":"duration=1.7582766439909296 clock=18100.62625029167"}
+{"action":"playFinished","s":7.7024902916637075,"value":"peakDBFS=-4.6842394 clock=18102.482569291667"}
+{"action":"routeAfter","s":7.702996666666877,"value":"MacBook Air扬声器"}
+{"s":7.715437833332544,"value":"","action":"end"}

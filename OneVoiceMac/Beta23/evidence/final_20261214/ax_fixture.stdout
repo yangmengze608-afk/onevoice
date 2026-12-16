@@ -1,0 +1,22 @@
+PASS deterministic rows appear instantly without Spark
+PASS AI working: slot changes in place, order unchanged
+PASS original usable during inference; late result does not replace the open preview
+PASS result staged in the fixed slot; user text untouched
+PASS compare view: original + suggestion + readable change list + warning; nothing spoken
+PASS edit requires re-confirmation; diff recomputed against the original
+PASS explicit confirmation completes the turn; user text still there; AI request cleared
+PASS known meaning-change case (V9 w04) shown with deletion highlighted
+PASS reject returns to compose, keeps the user's words, discards suggestion
+PASS switch to original from the compare view, then confirm
+PASS typo repair shown as a replacement
+PASS editing input during inference invalidates the request; late result ignored
+PASS editing input after a result discards the ready suggestion
+PASS user cancel: no late insertion
+PASS after 3 s the user is told AI is still working and can use the original
+PASS result between 3 and 10 s is kept (not discarded)
+PASS over 10 s: stop waiting, fall back to the basic path
+PASS late result after hard stop ignored; rule path still works
+PASS fault 'guard': message shown, original path still works
+PASS fault 'busy': message shown, original path still works
+PASS fault 'offline': message shown, original path still works
+ALL PASS
