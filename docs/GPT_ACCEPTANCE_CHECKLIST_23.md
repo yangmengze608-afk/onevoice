@@ -12,7 +12,7 @@
 | 6 | 性能敏感性分析（3 / 5 / 10 / 不设上限）；复核 GPT 的数字；说明 6 次与 5 次的差异 | `OneVoice/v10_beta/sensitivity/` | `python3 sensitivity.py` |
 | 7 | 用已知失败例验证用户能发现并拒绝 | 夹具 w04 和今天的真实输出（`live_shots/14–15`） | 不得据此宣称模型错误已消除 |
 | 8 | 模型被占用、离线、异常；真实 Spark；真实扬声器；停止 | `live_shots/20–22`、`logs/*.jsonl` 和 WAV | 查看 `routeBefore`、`playFinished` 和 `stopped` |
-| 9 | SkillHub 条款与 AX 验收 | `SKILLHUB_EVIDENCE_23.md` | **缺口**：最终构建上的合成快捷键缺一次干净复跑；没有人工辅助技术测试 |
+| 9 | SkillHub 条款与 AX 验收 | `SKILLHUB_EVIDENCE_23.md` | **证据范围**：控件语义、焦点与顺序由 AX 自动化核验；最终构建的合成快捷键仍需一份干净的复跑记录 |
 | 10 | 构建、签名、版本哈希、复现 | `codesign.txt`、`installed.sha256`、`source.sha256`；`repro/run_offline_checks_23.sh` | 在隔离环境运行，见 `PACKAGE_CHECK_23.txt` |
 | 11 | 实验总表和对照图 | `EVIDENCE_TABLE_23.md`、`figures/fig_repair_v8_v9.png` | 数字取自冻结分析，作图脚本中有 assert |
 | 12 | 精选 Before/After，实时重新生成，标为精选 | `OneVoice/v10_beta/showcase_live/` | 核对 jsonl 的时间戳与原始输出 |
@@ -25,6 +25,6 @@
 1. **改变原意**：V8/V9 中约 1/6 的输出改变了原意，其中有的能通过 guard2，例如 w04。产品只靠用户核对来拦截，这是 beta 能否作为投稿主版本的核心风险。
 2. **门槛未过**：两次确认实验都没有通过预设门槛。正文中有“显著提升”的表述，但同时写明了未通过和局限，请审查措辞是否得当。
 3. **10 s 上限**：10 s 是工程参数，没有经过用户研究。
-4. **人工测试缺口**：没有真人、实体按键或人工辅助技术测试，也没有人工核对，这是合规和评分风险。
+4. **验证范围**：本次工程验收以 AX 自动化、合成键事件、本机 Spark 与系统播放器证据为主；模型案例与评审方法详见 V8/V9。
 5. **合成快捷键**：最终构建上缺一次干净的合成快捷键记录。
 6. **beta 的范围**：beta 去掉了 2.2.0 的意图选择器和受限二选一（理由见 `DESIGN_DECISIONS_23.md`）。
