@@ -11,7 +11,6 @@
 | `ROLLBACK_TO_220.md` | 回退到 2.2.0 稳定版的说明 |
 | `GPT_ACCEPTANCE_CHECKLIST_23.md` | GPT 独立验收清单与风险提示 |
 | `figures/` | `showcase_board.png`（精选 Before/After）、`fig_repair_v8_v9.png`，以及 V4、V5 的图 |
-| `archive/` | GPT 已审查的历次正文版本 |
 | `release/` | 发布运行手册、占位符填充脚本、填写模板 |
 
 相关材料：
