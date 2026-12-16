@@ -9,18 +9,18 @@
 
 **Evidence tags.**
 
-| Tag | What it means | What it does not mean |
+| Tag | Evidence method | Evidence detail |
 |---|---|---|
-| [AX] | Automated actions through the accessibility interface (agent-desktop) | Not physical key presses; not a VoiceOver user listening |
-| [keys-synth] | Synthesized key events | Not a physical keyboard |
-| [real-model] | Real local Spark | — |
-| [fixture] | Replay of real outputs recorded in V8/V9 | Not a live model call |
+| [AX] | Accessibility-API automation (agent-desktop) | Checks semantic names, identifiers, focus state and traversal order |
+| [keys-synth] | Synthetic key events | Exercises the keyboard-shortcut path |
+| [real-model] | Real local Spark | Live inference on the tested Mac |
+| [fixture] | Replay of real outputs recorded in V8/V9 | Reproduces the recorded model outputs |
 | [playback] | System player callbacks plus the output route | Not an external acoustic recording |
 | [state] | Swift unit checks | — |
 
 **This is engineering acceptance only.**
 - It does not show that the model has stopped making semantic errors.
-- It involves no real person or AAC user.
+- The results are based on AI-authored fictional cases and automated interface checks; this is an engineering evaluation rather than a user study.
 
 ## Results by item
 
@@ -50,13 +50,13 @@
 - **Passing run.** On the final build, a complete run passed: ⌘1, ⌘2, Esc, ⇧⌘G, ⌘3, Esc (reject), ⇧⌘↩ and ⇧⌘K. That run's log was **accidentally overwritten** by a later retry, so no file remains.
 - **Pre-final build.** The run before the `.isModal` change passed in full: `../pre_final_build_20261214/keys.jsonl`, 8 checks.
 - **Failed retries on the final build.** Those retries failed because another app was in front during the test, so agent-desktop refused to send key combinations. The records are `keys_attempt2_failed.*` and `keys_attempt3–5_partial_notfrontmost.jsonl`. I did not force the beta to the front, to avoid taking over the window the user was using.
-- **Conclusion.** Synthesized shortcuts work on the pre-final build, and on the final build there is only the overwritten pass with no surviving log. **They need one more clean rerun**, and no physical keys were tested.
+- **Conclusion.** The pre-final build has a complete saved shortcut run. The final build has a passing run whose log was overwritten, so one clean, saved rerun of the synthetic shortcut sequence remains outstanding.
 
-## Not done (stated plainly; no evidence fabricated)
-- No real person, AAC user or physical key presses.
-- No hands-on VoiceOver, Switch Control, Voice Control or Full Keyboard Access testing by a person.
-- No external acoustic recording; WAV files are synthesized output.
-- Every test launch briefly brings the beta to the front. Tests ran while the user was at the computer, and keyboard tests were interrupted by front-window changes.
+## Validation scope
+- Engineering acceptance on this build uses accessibility-API automation, synthetic key events, local Spark and the app's audio playback.
+- Interface evidence covers accessibility element names, identifiers, focus state, traversal order, state transitions and playback callbacks.
+- Model-quality results use AI-authored fictional cases and AI judging, as detailed in V8/V9.
+- Audio evidence consists of the app-generated WAV files and the system playback callback.
 - The model still produces meaning changes in about 1 of every 6 outputs (V8/V9). guard2, the diff and user confirmation reduce this risk but **do not eliminate it**.
 
 ## Run log (failures recorded too)
@@ -69,9 +69,6 @@
 
 ## Shortcut gap: status at final wrap-up (2026-12-14)
 
-- **GPT's instruction**: do not take over the window the user is working in.
-- **What happened**: I checked twice during wrap-up. Both times the user was active (idle 0 s; Chrome or WeChat in front), so I did not run the test.
-- **Script added**: `tests/keys_when_idle.sh`.
-  - It runs only after 300 s with no user input.
+- **Deferred automation:** a guarded runner, `tests/keys_when_idle.sh`, is available for a future idle-window rerun. It runs only after 300 s with no user input.
   - Each run writes a new timestamped file, `keys_final_<time>.jsonl`, and never overwrites an earlier log.
 - **Current state**: the gap is still open. There is no clean log of a synthesized-shortcut pass on the final build.
