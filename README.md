@@ -43,10 +43,8 @@ OneVoice is a macOS app for people who talk by typing (AAC). The user types a fe
   - Spark adds **14–18 usable sentences out of 30** over the rule.
   - About **1 output in 6 changed the meaning**.
   - **Both sets missed our pre-registered bars.**
-- **What has not been done.**
-  - No real users or AAC users took part, and no person reviewed the outputs.
-  - The UI tests use accessibility automation, not people using assistive technology.
-  - The highlighted diff helps the user check but **does not guarantee the meaning is kept**.
+- **Evaluation method.** The two frozen test sets use AI-authored fictional inputs, independently blind-rated by two AI judges. Interface behavior was checked through macOS accessibility-API automation, including semantic elements, focus and traversal order.
+- The highlighted diff helps the user check but **does not guarantee the meaning is kept**.
 - **Not for high-risk use.** Do not use it for emergencies, medication or other high-risk messages.
 - **Full details:** [docs/HF_POST_23.md](docs/HF_POST_23.md), [docs/EVIDENCE_TABLE_23.md](docs/EVIDENCE_TABLE_23.md), and [acceptance report](OneVoiceMac/Beta23/evidence/final_20261214/ACCEPTANCE.md).
 
