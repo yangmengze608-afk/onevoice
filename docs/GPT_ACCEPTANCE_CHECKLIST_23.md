@@ -1,4 +1,6 @@
-# GPT 独立验收清单：OneVoice 2.3.0-beta
+# GPT 独立验收清单：OneVoice 2.3.0-beta（发布前历史记录）
+
+> 本清单记录发布前的独立验收任务。项目已于 2026-12-16 发布；公开入口为 Hugging Face Discussion #22 与 GitHub Discussion #35。
 
 逐项核对；路径相对于项目根 `#9/`（公开包内路径相同，前缀为包根）。
 
@@ -16,7 +18,7 @@
 | 10 | 构建、签名、版本哈希、复现 | `codesign.txt`、`installed.sha256`、`source.sha256`；`repro/run_offline_checks_23.sh` | 在隔离环境运行，见 `PACKAGE_CHECK_23.txt` |
 | 11 | 实验总表和对照图 | `EVIDENCE_TABLE_23.md`、`figures/fig_repair_v8_v9.png` | 数字取自冻结分析，作图脚本中有 assert |
 | 12 | 精选 Before/After，实时重新生成，标为精选 | `OneVoice/v10_beta/showcase_live/` | 核对 jsonl 的时间戳与原始输出 |
-| 13 | 中英文 HF 正文、GitHub 登记草稿 | `HF_POST_23.md`、`GITHUB_REGISTRATION_23.md` | 未发布；占位符待用户填写 |
+| 13 | 中英文 HF 正文、GitHub 登记文本 | `HF_POST_23.md`、`GITHUB_REGISTRATION_23.md` | 发布前正文与登记草稿留档；线上入口见 Hugging Face Discussion #22 与 GitHub Discussion #35 |
 | 14 | 独立、脱敏、可复现的公开候选包 | `Public_Beta23_20261214/` | 隐私 grep；MANIFEST；离线检查 |
 | 15 | 2.2.0 回退说明 | `ROLLBACK_TO_220.md` | — |
 | 16 | 贡献归属不混淆（Spark / 自研 / SkillHub） | `EVIDENCE_TABLE_23.md`“贡献归属”一节；HF 正文 | — |

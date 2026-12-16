@@ -1,14 +1,13 @@
-# GitHub Discussion #35 登记回复草稿（2.3.0-beta 候选，未发布）
+# GitHub Discussion #35 登记回复（已发布记录，2026-12-16）
 
-- **回复位置**：https://github.com/XHToken/Spark-X2.6/discussions/35
-- **前提**：HF 帖子发布之后才能回复。
-- **生成方式**：用 `release/fill_placeholders.py --registration` 生成填好的版本。
-- **授权**：未经用户明确授权，不得发布。
+- **回复位置**：https://github.com/XHToken/Spark-X2.6/discussions/35#discussioncomment-20455567
+- **Hugging Face 投稿**：https://huggingface.co/XHToken/Spark-X2.6-4B-GGUF/discussions/22
+- **状态**：已发布一次；本文件保存中英文回复正文。
 
 ---
 
 **OneVoice 2.3 beta: type less, express more. Local Spark suggests repairs for fragmented or mistyped input; the user reviews and confirms before the Mac speaks.**
-- **HF Discussion**: <{{HF_DISCUSSION_URL}}>
+- **HF Discussion**: <https://huggingface.co/XHToken/Spark-X2.6-4B-GGUF/discussions/22>
 - **Track**: Small screens and accessible interfaces.
 - **Code and media**: <https://github.com/yangmengze608-afk/onevoice> · demo video <https://github.com/yangmengze608-afk/onevoice/releases/download/v2.3.0-beta.1/OneVoice_2.3beta_demo_v3.mp4>
 - **Skill**: SkillHub `github/ios-accessibility` 0.0.0-git.90c957327253 (versionId 14222).
@@ -22,7 +21,7 @@
 - **AI-assisted development**: yes. Details are in the HF post.
 
 **OneVoice 2.3 beta：少打字，说完整。本地 Spark 为碎片和错字输入提供修复建议，用户核对确认后才由 Mac 发声**
-- **HF 帖子**：<{{HF_DISCUSSION_URL}}>
+- **HF 帖子**：<https://huggingface.co/XHToken/Spark-X2.6-4B-GGUF/discussions/22>
 - **方向**：小屏交互与无障碍设备。
 - **代码与媒体**：<https://github.com/yangmengze608-afk/onevoice> · 演示视频 <https://github.com/yangmengze608-afk/onevoice/releases/download/v2.3.0-beta.1/OneVoice_2.3beta_demo_v3.mp4>
 - **技能**：SkillHub `github/ios-accessibility` 0.0.0-git.90c957327253（versionId 14222）。

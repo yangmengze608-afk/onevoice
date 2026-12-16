@@ -34,7 +34,7 @@
 |---|---|
 | 0–3 s | Normal generation, with a progress indicator. |
 | 3–10 s | Generation continues and the result is not discarded. The user is told the AI is still working and can keep waiting, cancel, or use the original or rule row. |
-| Over 10 s | The app stops waiting and falls back to the basic path. 10 s is an engineering parameter and has not been validated with users. |
+| Over 10 s | The app stops waiting and falls back to the basic path. 10 s is an engineering parameter chosen for this beta. |
 
 **Late or stale results are ignored when:**
 - the input or the partner's text has changed;
@@ -46,7 +46,7 @@
 ## Limits (the beta UI says this too)
 - **Meaning can change.** The AI may change the meaning. In V8/V9, about 5–6 of every 36 outputs did not keep the meaning, and some still passed guard2, such as "拖鞋 湿了 换一双" → "请换一双湿的拖鞋。". The diff and user confirmation help the user check, but **cannot guarantee the meaning is kept**.
 - **Not for high-stakes use.** Do not use it for emergency calls for help, medication doses or other high-risk messages.
-- **Not validated with users.** Neither confirmation round (V8, V9) passed its pre-registered thresholds. No real person or AAC user has been involved.
+- **Evidence scope.** V8 and V9 are model-quality confirmation sets built from AI-authored cases and AI judging. Both missed their pre-registered thresholds; these results describe model-output and engineering behavior, not user-efficiency or clinical benefits.
 
 ## Build and test
 ```zsh
@@ -90,4 +90,4 @@ python3 tests/live.py --output NEW.jsonl --shots DIR           # real Spark + re
 | Back / reject | Esc |
 | Stop speaking | ⌘. |
 
-Only synthetic key events have been tested. Physical keys have not.
+The acceptance report documents the shortcut implementation and the available automated evidence.

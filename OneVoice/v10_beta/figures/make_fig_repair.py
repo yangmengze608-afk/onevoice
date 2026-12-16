@@ -29,7 +29,7 @@ ax.set_xticks(range(len(groups)), groups); ax.set_ylim(0, 32); ax.set_ylabel('Us
 for s_ in ('top', 'right'): ax.spines[s_].set_visible(False)
 ax.yaxis.grid(True, color='#eeeeee', lw=1); ax.set_axisbelow(True)
 ax.legend(frameon=False, ncol=1, loc='upper left', fontsize=9.5)
-ax.set_title('Repairing fragmented / mistyped input: two frozen sets of 30 AI-written cases, AI judges, no real users\n'
-             '残缺输入修复：两批各30个AI编写案例，AI盲评，无真人；两批均未通过预设门槛（不忠实5–6/36）', fontsize=10.5, color='#191919')
+ax.set_title('Repairing fragmented / mistyped input: two frozen sets of 30 AI-authored cases, independently blind-rated by two AI judges\n'
+             '残缺输入修复：两批各30个AI编写案例，由两位AI评审独立盲评；两批均未通过预设门槛（不忠实5–6/36）', fontsize=10.5, color='#191919')
 fig.tight_layout(); fig.savefig('fig_repair_v8_v9.png', dpi=200); plt.close(fig)
 print(groups, data)

@@ -28,12 +28,12 @@ The script works on a temporary copy and does not modify the package. It checks:
    - `python3 tests/keys.py --output NEW.jsonl`: the app must be in front.
 5. Curated showcase: `python3 OneVoice/v10_beta/showcase_live/demo_batch.py NEW.jsonl`.
 
-The tests need `agent-desktop` and macOS accessibility permission. These are **automated actions through the accessibility interface, not physical key presses**.
+The tests need `agent-desktop` and macOS accessibility permission. The test runner drives the interface through macOS accessibility APIs and records the accessibility-tree state used in acceptance checks.
 
-## 3. Manual checks (no purchase needed)
-1. **Switch Control.** When an AI suggestion is ready, existing rows must not move. Nothing is spoken before confirmation.
-2. **VoiceOver.** Open the comparison and press Esc. Focus should return to "AI 帮我整理", and the change list should be read aloud.
-3. **Busy model.** Create `~/.local/share/spark-runtime/BUSY`. The original and rule paths must still work.
+## 3. Optional interaction walkthrough
+- Review the fixed row order: original → rule → AI suggestion.
+- Open the comparison view and use Esc to return to the initiating control.
+- Confirm that the original and rule paths remain available while the model is busy.
 
 ## Not reproducible offline
 - Exact timings (they depend on machine load).

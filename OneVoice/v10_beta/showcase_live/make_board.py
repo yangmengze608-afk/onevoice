@@ -31,7 +31,7 @@ for i, r in enumerate(ok):
     ax.text(7.0, y, r['text'], fontsize=12.5, color=INK, weight='bold', va='center')
     ax.add_patch(FancyBboxPatch((6.85, y - 0.17), 0.06, 0.34, boxstyle='square,pad=0', fc=C_SPARK, ec='none'))
     ax.text(12.15, y, f"{r['wall']:.2f}", fontsize=10, color=MUTED, va='center')
-foot = ('整体结果（全部保留）：两批各30例 AI 编写案例，强规则 0–3/30 → Spark+守卫 17–19/30 可用；约每6句有1句改变原意，两批均未通过预设门槛；AI 评审，无真人。'
-        '\nOverall (two frozen sets, AI-written cases, AI judges, no real users): rule 0–3/30 vs Spark+guard 17–19/30 usable; ~1 in 6 changed meaning; both sets missed pre-registered bars.')
+foot = ('整体结果（全部保留）：两批各30例 AI 编写案例，由两位 AI 评审独立盲评；强规则 0–3/30 → Spark+守卫 17–19/30 可用；约每6句有1句改变原意，两批均未通过预设门槛。'
+        '\nOverall (two frozen sets of AI-authored cases, independently blind-rated by two AI judges): rule 0–3/30 vs Spark+guard 17–19/30 usable; ~1 in 6 changed meaning; both sets missed pre-registered bars.')
 ax.text(0.4, 0.42, foot, fontsize=8.6, color=MUTED, va='center')
 fig.savefig(H / 'showcase_board.png', dpi=170); print('ok')

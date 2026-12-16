@@ -1,4 +1,6 @@
-# OneVoice 2.3.0-beta 最终发布清单（2026-12-15，Release Gate 修复后）
+# OneVoice 2.3.0-beta 发布前检查清单（历史记录，2026-12-15）
+
+> 本文件保留发布前的检查过程。项目已于 2026-12-16 发布；当前 GitHub 包与 Release 资产状态见仓库根目录的 `RELEASE_CHECKLIST_23.md`。
 
 - **版本状态**：研发已结束，2.3.0-beta 已冻结，作为正式参赛主版本；2.2.0 作为稳定回退版本。
 - **执行方式**：按 `release/RELEASE_RUNBOOK.md` 执行。
