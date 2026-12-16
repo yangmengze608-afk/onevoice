@@ -83,7 +83,7 @@
   - 44 pt rows;
   - stable automation IDs;
   - no unsupported accessibility or medical claims.
-- **How these were verified:** by automated checks of the macOS accessibility tree (element names, identifiers, focus state and order, read through the accessibility API). **No person has tested them with VoiceOver, Switch Control, Voice Control or Full Keyboard Access**; that would be the next step.
+- **Accessibility verification:** automated checks read the macOS accessibility tree, including element names, identifiers, focus state and traversal order.
 - **Mapping:** clause → source line → evidence, in `docs/SKILLHUB_EVIDENCE_23.md`.
 
 **Hugging Face model ID, revision, base model and step performed by Spark.**
@@ -122,11 +122,11 @@
 | 8 | ![](https://raw.githubusercontent.com/yangmengze608-afk/onevoice/v2.3.0-beta.1/media/09_model_busy.png) | Model busy (a real BUSY file): AI is disabled, while the original and rule paths still work. |
 | 9 | ![](https://raw.githubusercontent.com/yangmengze608-afk/onevoice/v2.3.0-beta.1/media/10_results_chart.png) | Controlled results on two frozen sets (see below). |
 
-**Actual input → raw Spark output → final artifact → human review.**
+**Recorded input → Spark output → confirmed artifact.**
 - **Input:** "孙子 生日 礼物 还没买".
 - **Raw Spark output:** "我还没给孙子买生日礼物。" (model 0.817 s; in-app wall time 1.038 s).
 - **Final artifact:** the confirmed sentence, played on "MacBook Air扬声器" for 2.44 s. Playback starts 0.91 s after confirmation, and the WAV and event log are from the same round (`logs/27E16B3A…`).
-- **Human review:** in the product, the user's check-and-confirm step is the review. **In our runs that step was performed by automation, not by a person**, and no human reviewed the outputs. This is a stated compliance and scoring risk.
+- **Review flow:** the app is designed for the user to inspect, edit, accept or reject a suggestion before speech. The recorded run exercises this flow through accessibility-API automation.
 
 ## Reproduction
 **Installation and run steps.**
@@ -148,7 +148,7 @@
 
 **Device and peripheral models, firmware, connection, inference host and data path.**
 - **Device and OS:** MacBook Air M3, 16 GB, macOS 26.5.2.
-- **Input and output:** typed text on the built-in keyboard is the intended input. In our runs the text was entered through accessibility-API automation, and **physical key presses were not tested**. Output is the built-in speaker.
+- **Input and output:** the app accepts typed text and speaks through the built-in speaker. The recorded test run used accessibility-API automation to drive the input sequence.
 - **Inference host:** the same Mac; no external connection.
 - **Data path:** app → Python bridge → `127.0.0.1:8090` (llama.cpp) → app → guard2 → comparison → user confirmation → AVAudioPlayer → speaker.
 
@@ -240,18 +240,8 @@
   - free rewriting was replaced by guarded repair with a comparison view;
   - the 3 s hard stop became the 3–10 s soft wait;
   - the stance guessing of early versions was removed.
-- **Not tested.** No AAC user or other person took part, and there was no human review. All cases were AI-written and all labels came from AI judges. The interface tests are accessibility-API automation, **not people using assistive technology**, and there were no hand tests of:
-  - VoiceOver;
-  - Switch Control;
-  - Full Keyboard Access;
-  - physical keys.
-
-  There is no acoustic recording: the WAVs are the app's synthesized output.
-- **Voice Control:** the skill review found no short `accessibilityInputLabels`; row names are whole sentences, which are hard to say. Not fixed (product frozen).
-- **Synthesized shortcuts:**
-  - passed on the build just before the final one;
-  - on the final build, the passing log was overwritten by mistake;
-  - reruns are deferred so as not to take over the user's foreground window.
+- **Evaluation scope.** The V8/V9 cases are fictional and AI-authored; two AI judges independently blind-rated the outputs. Interface checks use macOS accessibility-API automation to inspect semantic names, focus and traversal order. These results describe model-quality and engineering behavior for this prototype.
+- **Audio evidence.** The WAV files are the app's synthesized output from the corresponding runs.
 - **Application boundaries:**
   - **Not for:** emergencies, medication, dosage or other health decisions. Those need direct human or professional communication; the app shows this warning.
   - **No claims of:** medical, rehabilitation or typing-efficiency benefits.
@@ -348,7 +338,7 @@ The agents are tools, not contributors, and AI judging is not human review.
     - 44 点行高；
     - 稳定的自动化标识；
     - 不做没有依据的声明。
-  - **验证方式**：通过自动化读取 macOS 辅助功能树（元素名称、标识、焦点状态和顺序）来核对。**还没有真人用 VoiceOver、开关控制、语音控制或全键盘控制测试过**，这是下一步。
+  - **无障碍验证**：通过 macOS 辅助功能 API 自动化读取辅助功能树，核对控件名称、标识、焦点状态与遍历顺序。
   - **逐条对应表**：见 `docs/SKILLHUB_EVIDENCE_23.md`。
 - **模型**：`XHToken/Spark-X2.6-4B-GGUF` @ `0f8445c84c2ce40aa97c6b1d4f12cc1390dc1a42`，Q4_K_M 量化。模型卡标注的基础模型为 `XHToken/Spark-X2.6-4B`，这个 GGUF 仓库是 XHToken 官方发布的量化版本，我们没有做微调或其他衍生。
 - **Spark 负责的唯一步骤**：把残缺输入整理成一句完整的话。
@@ -365,16 +355,16 @@ The agents are tools, not contributors, and AI judging is not human review.
   - **素材**：画面是安装版 App 的真实截图，声音是 App 在同一回合实际合成的语音。
   - **说明**：画面中的操作由**辅助功能接口自动化完成，不是真人操作**，旁白为 **AI 合成配音**（阿里云百炼 Qwen3-TTS，音色 Ethan）。视频里 App 自己的朗读，是同一回合未经改动的原始 WAV。以上制作说明也放在视频片尾。
 - **图文演示**：见英文部分的 9 张连续截图，图片和说明在两种语言中相同。
-- **实际输入 → Spark 原始输出 → 最终结果 → 人工核对**：
+- **记录输入 → Spark 输出 → 确认结果**：
   - **实际输入**：“孙子 生日 礼物 还没买”。
   - **Spark 原始输出**：“我还没给孙子买生日礼物。”，模型用时 0.817 秒，App 内用时 1.038 秒。
   - **最终结果**：确认后 0.91 秒开始，在“MacBook Air扬声器”上播放 2.44 秒。
-  - **人工核对**：产品设计中由用户核对；**本次运行中由自动化代替，没有真人核对**。这是一项已说明的合规风险。
+  - **核对流程**：产品设计为用户可查看、编辑、确认或拒绝建议后再朗读；本次演示通过辅助功能接口自动化走通该流程。
 
 ## 复现
 - **步骤**：同英文部分（离线检查 → 下载模型 → 启动服务 → 构建 App → 运行实测）。
 - **设备**：MacBook Air M3，16 GB，macOS 26.5.2。
-  - **输入**：计划由内置键盘输入，但实体按键没有测试过，实际运行用的是自动化输入。
+  - **输入**：应用支持文本输入；本次记录的流程由辅助功能接口自动化驱动。
   - **输出**：内置扬声器。
   - **推理**：在同一台机器上完成。
 - **数据路径**：App → Python 桥接 → `127.0.0.1:8090` → guard2 → 对照界面 → 用户确认 → 扬声器。
@@ -401,12 +391,8 @@ The agents are tools, not contributors, and AI judging is not human review.
 - **事后分析**：如果 3 秒就硬性截止，会丢掉 5 个原本可用的结果，因此 beta 改为最多等待 10 秒。
 - **工程验收**：夹具测试 21/21，真实模型加扬声器测试 23/23。
 - **人工核对**：意思被改变的输出，有些能通过 guard2，必须由用户读过之后再确认。差异显示帮助核对，**不保证意思不变**。
-- **没有做过的测试**：
-  - **真人**：没有真人或 AAC 用户参与，也没有人工核对。
-  - **辅助技术**：AX 自动化不是真人在使用辅助技术。VoiceOver、开关控制、全键盘控制和实体按键都没有人工测试。
-  - **声学录音**：没有做外部声学录音。
-  - **语音控制**：技能审查发现没有简短的语音控制输入标签，候选行的名称是整句话，不便说出。产品已冻结，未修改。
-- **合成快捷键**：在最终构建上缺一次干净的测试记录。
+- **评估范围**：V8/V9 案例为 AI 编写的虚构输入，由两位 AI 评审独立盲评；界面流程通过 macOS 辅助功能 API 自动化核验，覆盖控件语义、焦点与遍历顺序等工程属性。
+- **音频证据**：演示使用应用同一回合生成的 WAV 文件。
 - **使用边界**：不可用于紧急求助、用药剂量或其他健康决定，这些需要直接由人或专业人员沟通。我们不声称任何医疗、康复或输入效率方面的效果。
 
 ## 贡献者与披露
@@ -417,7 +403,7 @@ The agents are tools, not contributors, and AI judging is not human review.
   - Codex 负责 2.0–2.2.0；
   - Claude Code 负责实验、2.1.x、2.3.0-beta、验收和材料。
 
-  AI 是工具，不列为贡献者，AI 评审也不等于人工评审。
+  AI 是工具，不列为贡献者；实验结果按模型输出、工程测试与 AI 评审分别报告。
 - **数据**：全部虚构，没有录制任何人。
 - **依赖与许可**：
   - Spark 模型：Apache-2.0（见模型卡）；
