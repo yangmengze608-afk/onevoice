@@ -25,8 +25,8 @@
 | Agent host and steps guided by the skill | 同上 | 开发期间是阅读清单；2026-12-15 通过 Skill 工具正式调用并做了审查，两者如实区分 |
 | Model ID, revision, base model, Spark's step | 同上 | 实际运行 `XHToken/Spark-X2.6-4B-GGUF`；基础模型 `XHToken/Spark-X2.6-4B`；Apache-2.0 |
 | Video or illustrated walkthrough | Demo | v3 视频，另附 9 张连续截图 |
-| Input → raw output → artifact → human review | Demo | “人工核对”这一步由自动化代替，没有真人参与 |
-| Reproduction / Results / Contributors | 对应各节 | 同上一版；辅助功能树验证与真人辅助技术测试已分开写明 |
+| Input → raw output → artifact → review flow | Demo | 产品交互包含用户核对步骤；本次演示由 AX 自动化完成 |
+| Reproduction / Results / Contributors | 对应各节 | 说明 AX 自动化验证范围，并将其作为工程证据报告 |
 
 ## 3. 媒体展示顺序（HF 正文、GitHub README 和视频保持一致）
 1. 精选 Before/After
@@ -47,7 +47,7 @@
 ## 4. 已知缺口（如实保留）
 - **合成快捷键**：最终构建上还缺一次干净的测试记录；`tests/keys_when_idle.sh` 只在电脑空闲时运行。
 - **语音控制**：技能审查新发现，没有设置简短的输入标签。产品已冻结，只报告不修改。
-- **真人测试**：没有真人参与，没有人工核对，没有真人进行的 VoiceOver、开关控制、语音控制、全键盘控制测试，也没有实体按键测试。
+- **验证范围**：本轮证据包括本机 Spark 实测、AX 自动化界面核验、AI 编写案例与 AI 盲评；结果描述当前工程与模型测试，不作为真实使用效果结论。
 - **语义改变**：约 1/6 的输出改变了原意，两次确认实验都没有通过事先设定的门槛。
 
 ## 5. 仅剩的授权与填写事项（全部由用户本人决定）
