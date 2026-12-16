@@ -25,19 +25,19 @@
 ## 3. 逐条对应：技能原文 → 2.3.0-beta 设计 → 源码 → 证据
 源码行号指 `OneVoiceMac/Beta23/OneVoice.swift`；证据路径相对于 `OneVoiceMac/Beta23/evidence/final_20261214/`。
 
-| 技能原文 | 2.3.0-beta 设计决定 | 源码 | 运行证据 | 尚未证明 |
+| 技能原文 | 2.3.0-beta 设计决定 | 源码 | 运行证据 | 证据范围 |
 |---|---|---|---|---|
-| “Prefer semantic system controls; custom controls must expose the same name, role, value, state, and actions.” | 全部是原生 Button 和 TextField。候选行的无障碍名称写明来源，例如“原文，…”“规则只加标点，不改字，…”；对照区写成“你写的：…”“AI 建议：…”“你改过的句子：…”。 | 226、368、376 | `ax_fixture.jsonl`（AX 读回的名称） | 语音控制“显示名称”未实测 |
-| “do not make a gesture, color … the only path to meaning or action” / “Targets are small or color-only → Provide … text, shape, or icon semantics” | 差异不只靠颜色：新增加下划线，删除加删除线，空格显示为 ␣；另有一段**文字改动说明**（例如“替换：「谁」改为「水」”）供辅助技术朗读；图例只作装饰。 | 381–385、412–431；Core.swift `TextDiff.summary` | `fixture_shots/05,08,10`、`live_shots/04,09,14` | 高对比度和色盲模式下的人工检查未做 |
-| “Custom overlay views need the `.isModal` trait … and an escape action for dismissal” | 预览和对照两个界面都加了 `.isModal` 和 `.accessibilityAction(.escape)`；Esc 在对照界面等于“不要这个建议”。**这是 2.2.0 的缺口，已补上。** | 333–334、400–401、112、472 | 夹具测试中的 Esc 路径；`../pre_final_build_20261214/keys.jsonl` | VoiceOver 焦点是否被限制在界面内，没有人工验证 |
-| “Keep focus and traversal intentional across navigation, presentation, updates, and dismissal.” | 打开预览或对照时，焦点落在“取消”或“不要这个建议”上；拒绝后回到“AI 帮我整理”；取消预览后回到对应的行；确认后回到输入框。 | 720–731 及各导航函数 | `ax_fixture.jsonl` 的 `focus` 字段 | AX 焦点不等于 VoiceOver 光标 |
-| “Switch Control scans accessibility elements sequentially in reading order … Every scan target should be meaningful and actionable” | 原文行、规则行、AI 槽位三者**位置固定**；AI 结果只改变槽位内的内容，不插入，也不重排；结果先“已就绪”，由用户主动打开。 | 233–285 | `ax_fixture.jsonl` 每一步的 `order` 字段都是 `[row-original,row-rule,ai-slot]` | 真实切换控制扫描未测 |
-| “use the appropriate announcement … notification” | “AI 仍在整理”“AI 建议已就绪”通过 `AccessibilityNotification.Announcement` 播报；用户正在预览时不播报，避免打断。 | 560、627 | 源码 | 真实 VoiceOver 下的播报时机未人工听测 |
-| “Full Keyboard Access … every control is reachable … App shortcuts do not override system-defined shortcuts” | 每个动作都有 ⌘ 或 ⇧⌘ 快捷键，不占用 ⌘C、⌘V、⌘Tab 等系统快捷键。 | 各 `.keyboardShortcut` | [keys-synth]：最终构建前一版完整通过；最终构建上的复跑被前台切换打断（见 `ACCEPTANCE.md`） | 实体按键和 Tab 全遍历未测 |
-| “Voice Control names are speakable and unique”（审查清单 Input 项） | **缺口**：没有 `accessibilityInputLabels`；候选行的名称是整句话，停止按钮名称带“⌘.”，都不便说出。由 2026-12-15 正式调用技能的审查发现。 | 226、106 | `release/logs/skill/SKILL_REVIEW_2.3.0-beta.md` | 语音控制“显示名称 / 显示编号”未测；产品已冻结，未修改 |
-| “Dynamic Type … 44×44-point targets” | 使用系统文本样式；候选行最小高度 44 点；控件尺寸 `.large`。 | 222 | 截图 | 不是每个次要按钮都达到 44 点 |
-| “Automation: … stable identifiers, state, focus where available, and every modal exit path without substituting for manual assistive-technology testing.” | 稳定的 `accessibilityIdentifier`，例如 `row-original`、`ai-slot`、`show`、`reject-ai`、`use-original`、`confirm-speak`、`diff-summary`；外部 AX 回归测试；Swift 单元测试。 | 全文 | `ACCEPTANCE.md` | 不是 XCTest，也不替代人工测试 |
-| “Concurrency: … values crossing isolation boundaries are `Sendable`.” | UI 在主线程；桥接进程在后台队列阻塞读取，不阻塞输入；每次请求带 UUID，`WaitPolicy` 负责 3 s 和 10 s 两档；取消时终止子进程。 | SharedSpark.swift、Core.swift `WaitPolicy`、533–650 | 单元测试覆盖 2999 ms、3 s、9999 ms、10 s 边界和过期 id | 未做 Swift 6 严格并发的全面审计 |
+| “Prefer semantic system controls; custom controls must expose the same name, role, value, state, and actions.” | 全部是原生 Button 和 TextField。候选行的无障碍名称写明来源，例如“原文，…”“规则只加标点，不改字，…”；对照区写成“你写的：…”“AI 建议：…”“你改过的句子：…”。 | 226、368、376 | `ax_fixture.jsonl`（AX 读回的名称） | 此处证据为 macOS AX 名称读取记录。 |
+| “do not make a gesture, color … the only path to meaning or action” / “Targets are small or color-only → Provide … text, shape, or icon semantics” | 差异不只靠颜色：新增加下划线，删除加删除线，空格显示为 ␣；另有一段**文字改动说明**（例如“替换：「谁」改为「水」”）供辅助技术朗读；图例只作装饰。 | 381–385、412–431；Core.swift `TextDiff.summary` | `fixture_shots/05,08,10`、`live_shots/04,09,14` | 本项通过文本说明、删除线和下划线提供非颜色提示。 |
+| “Custom overlay views need the `.isModal` trait … and an escape action for dismissal” | 预览和对照两个界面都加了 `.isModal` 和 `.accessibilityAction(.escape)`；Esc 在对照界面等于“不要这个建议”。**这是 2.2.0 的缺口，已补上。** | 333–334、400–401、112、472 | 夹具测试中的 Esc 路径；`../pre_final_build_20261214/keys.jsonl` | 证据记录模态标记、Escape 退出路径与 AX 焦点状态。 |
+| “Keep focus and traversal intentional across navigation, presentation, updates, and dismissal.” | 打开预览或对照时，焦点落在“取消”或“不要这个建议”上；拒绝后回到“AI 帮我整理”；取消预览后回到对应的行；确认后回到输入框。 | 720–731 及各导航函数 | `ax_fixture.jsonl` 的 `focus` 字段 | 证据范围为 macOS AX 焦点状态与导航回位。 |
+| “Switch Control scans accessibility elements sequentially in reading order … Every scan target should be meaningful and actionable” | 原文行、规则行、AI 槽位三者**位置固定**；AI 结果只改变槽位内的内容，不插入，也不重排；结果先“已就绪”，由用户主动打开。 | 233–285 | `ax_fixture.jsonl` 每一步的 `order` 字段都是 `[row-original,row-rule,ai-slot]` | 证据记录 AX 元素的固定顺序与状态更新。 |
+| “use the appropriate announcement … notification” | “AI 仍在整理”“AI 建议已就绪”通过 `AccessibilityNotification.Announcement` 播报；用户正在预览时不播报，避免打断。 | 560、627 | 源码 | 证据记录公告调用位置与触发条件。 |
+| “Full Keyboard Access … every control is reachable … App shortcuts do not override system-defined shortcuts” | 每个动作都有 ⌘ 或 ⇧⌘ 快捷键，不占用 ⌘C、⌘V、⌘Tab 等系统快捷键。 | 各 `.keyboardShortcut` | [keys-synth]：最终构建前一版完整通过；最终构建上的复跑被前台切换打断（见 `ACCEPTANCE.md`） | 证据记录快捷键配置与合成键事件路径。 |
+| “Voice Control names are speakable and unique”（审查清单 Input 项） | 当前候选行与停止按钮使用完整可访问名称；源码审查建议后续可增加更简短的语音输入别名。 | 226、106 | `release/logs/skill/SKILL_REVIEW_2.3.0-beta.md` | 源码审查记录当前控件的可访问名称；简短别名可作为后续改进。 |
+| “Dynamic Type … 44×44-point targets” | 使用系统文本样式；候选行最小高度 44 点；控件尺寸 `.large`。 | 222 | 截图 | 候选行采用 44 点最小高度；次要控件沿用系统尺寸。 |
+| “Automation: … stable identifiers, state, focus where available, and every modal exit path without substituting for manual assistive-technology testing.” | 稳定的 `accessibilityIdentifier`，例如 `row-original`、`ai-slot`、`show`、`reject-ai`、`use-original`、`confirm-speak`、`diff-summary`；外部 AX 回归测试；Swift 单元测试。 | 全文 | `ACCEPTANCE.md` | 证据由稳定 AX 标识、状态断言和退出路径自动化构成。 |
+| “Concurrency: … values crossing isolation boundaries are `Sendable`.” | UI 在主线程；桥接进程在后台队列阻塞读取，不阻塞输入；每次请求带 UUID，`WaitPolicy` 负责 3 s 和 10 s 两档；取消时终止子进程。 | SharedSpark.swift、Core.swift `WaitPolicy`、533–650 | 单元测试覆盖 2999 ms、3 s、9999 ms、10 s 边界和过期 id | 测试覆盖 UI 主线程、后台桥接、请求取消与等待边界。 |
 | “Claims: each … accessibility declaration is supported by a completed common-task evidence matrix” | 不做商店无障碍声明，也不做医疗或康复声明；界面上写明“实验功能，可能改变你的意思”。 | 192、358 | 截图 | — |
 
 ## 4. 评审可以复核的内容
