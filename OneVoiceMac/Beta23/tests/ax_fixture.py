@@ -41,6 +41,9 @@ rows = until(lambda r: find(r, "diff-summary"))
 assert name(rows, "compare-suggestion") == "AI 建议：我还没给孙子买生日礼物。"
 assert name(rows, "compare-original") == "你写的：孙子 生日 礼物 还没买"
 assert find(rows, "warning") and "stop" in [nid(x) for x in rows if "disabled" in x.get("states", [])]
+assert find(rows, "confirm-meaning-warning"), "Missing reminder next to compare confirmation"
+assert "AI 可能改变原意" in name(rows, "confirm-meaning-warning")
+assert "朗读前请核对" in name(rows, "confirm-meaning-warning")
 assert "还没有朗读" in name(rows, "status")
 R.rec("compare view: original + suggestion + readable change list + warning; nothing spoken", rows, "compare",
       summary=name(rows, "diff-summary"))

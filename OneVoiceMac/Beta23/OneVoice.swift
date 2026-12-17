@@ -386,6 +386,10 @@ struct ExpressionView: View {
         }.font(.caption).foregroundStyle(.secondary).accessibilityHidden(true)
       }
       if !editing {
+        Label("AI 可能改变原意。朗读前请核对上方将要说出的完整文字。", systemImage: "exclamationmark.triangle")
+          .font(.callout.weight(.semibold))
+          .fixedSize(horizontal: false, vertical: true)
+          .accessibilityIdentifier("confirm-meaning-warning")
         HStack {
           Button(edited ? "确认并朗读改过的句子" : "确认并朗读这句") { confirm(text, .ai) }.buttonStyle(.borderedProminent)
             .accessibilityIdentifier("confirm-speak").keyboardShortcut(.return, modifiers: [.command, .shift])

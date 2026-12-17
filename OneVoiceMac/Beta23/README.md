@@ -44,7 +44,8 @@
 **Basic functions always work.** Inference never blocks typing or the basic path. Even when Spark is busy (BUSY file), offline or failing, typing and the original and rule rows still work.
 
 ## Limits (the beta UI says this too)
-- **Meaning can change.** The AI may change the meaning. In V8/V9, about 5–6 of every 36 outputs did not keep the meaning, and some still passed guard2, such as "拖鞋 湿了 换一双" → "请换一双湿的拖鞋。". The diff and user confirmation help the user check, but **cannot guarantee the meaning is kept**.
+- **Meaning can change.** Both frozen confirmation sets failed the pre-registered meaning-change gate (at most 3/36): V8 had 5/36 flagged by each AI judge; V9 had 5/36 and 6/36. The recorded V9 case "拖鞋 湿了 换一双" (the slippers got wet; change them) → "请换一双湿的拖鞋。" (put on a pair of wet slippers) passed guard2 despite changing the meaning. The diff and user confirmation help the user check, but **cannot guarantee the meaning is kept**.
+- **Review exact text before speaking.** Build 2300.2 adds a short reminder directly above the compare-and-speak controls, in addition to the existing warning at the top of the view. Use the original, edit or reject if the suggestion is wrong. The model and frozen guard are unchanged. Historical screenshots and acceptance evidence are from build 2300.1.
 - **Not for high-stakes use.** Do not use it for emergency calls for help, medication doses or other high-risk messages.
 - **Evidence scope.** V8 and V9 are model-quality confirmation sets built from AI-authored cases and AI judging. Both missed their pre-registered thresholds; these results describe model-output and engineering behavior, not user-efficiency or clinical benefits.
 

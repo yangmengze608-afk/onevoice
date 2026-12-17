@@ -20,6 +20,12 @@ for must in ('confirm(', 'speech.speak(t', 'WaitPolicy()', 'assistStale', 'input
     assert must in src, must
 assert src.count('speech.speak(') == 1 and src.split('speech.speak(')[0].rsplit('private func', 1)[1].startswith(' confirm(')
 print('PASS the only speech call sits inside confirm()')
+compare = src.split('private func compare(', 1)[1].split('private func legend(', 1)[0]
+assert compare.count('confirm-meaning-warning') == 1
+assert 'AI 可能改变原意。朗读前请核对上方将要说出的完整文字。' in compare
+assert compare.index('confirm-meaning-warning') < compare.index('Button(edited ?')
+assert info['CFBundleVersion'] == '2300.2'
+print('PASS compare-and-speak reminder is adjacent to confirmation in source; build 2300.2')
 if len(sys.argv) > 1:
     app = Path(sys.argv[1]); built = Path(subprocess.check_output([str(H / 'build.sh')], text=True).strip().splitlines()[-1])
     for rel in ('Contents/MacOS/OneVoiceBeta', 'Contents/Info.plist', *[f'Contents/Resources/{f}' for f in

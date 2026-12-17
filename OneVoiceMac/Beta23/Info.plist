@@ -3,7 +3,7 @@
 <plist version="1.0"><dict>
 <key>CFBundleIdentifier</key><string>local.onevoice.beta</string>
 <key>CFBundleShortVersionString</key><string>2.3.0</string>
-<key>CFBundleVersion</key><string>2300.1</string>
+<key>CFBundleVersion</key><string>2300.2</string>
 <key>OVReleaseChannel</key><string>beta (experimental, not the stable release)</string>
 <key>CFBundleName</key><string>OneVoice Beta</string>
 <key>CFBundleDisplayName</key><string>OneVoice Beta</string>

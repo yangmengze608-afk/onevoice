@@ -4,6 +4,8 @@
 
 OneVoice is a macOS app for people who talk by typing (AAC). The user types a few keywords or makes typos, and **Spark-X2.6-4B running on the same Mac** suggests a complete sentence. The user compares it with what they typed and checks every highlighted change. The built-in speaker says the sentence only after the user confirms it.
 
+> **Beta safety notice:** AI suggestions can change the intended meaning, even when guard2 accepts them. Review the exact text before confirming speech. Use your original text or reject the suggestion if anything is wrong. Do not use this beta for high-risk messages.
+
 ![Curated before/after](media/01_showcase_board.png)
 *13 curated cases generated live on-device. This is not a random sample; overall results and failures are in [Results](#results-and-limits).*
 
@@ -38,15 +40,22 @@ OneVoice is a macOS app for people who talk by typing (AAC). The user types a fe
 ![Results](media/10_results_chart.png)
 
 - **Baseline.** The rule splits the input on spaces, joins the pieces with commas and adds 。 or ？ at the end. It never changes a character. We did not compare against spell-checkers or input-method correction.
-- **Test set.** Two frozen sets of 30 broken inputs each, written by AI and blind-judged by two AI judges.
+- **Test sets.** V8 and V9 were two independent frozen sets of 36 AI-authored cases each (30 broken inputs and 6 complete controls), blind-rated by two AI judges.
 - **Results.**
   - Spark adds **14–18 usable sentences out of 30** over the rule.
-  - About **1 output in 6 changed the meaning**.
-  - **Both sets missed our pre-registered bars.**
+  - **Both sets failed the pre-registered meaning-change gate** (at most 3 of 36 cases): V8 had 5/36 flagged by each judge; V9 had 5/36 and 6/36, respectively. These are AI-judged model-output results, not real-user safety rates.
+  - **Concrete guard2 miss:** `拖鞋 湿了 换一双` (“the slippers got wet; change them”) became `请换一双湿的拖鞋。` (“please put on a pair of wet slippers”) in a recorded V9 case. guard2 accepted it despite the altered intent. The live demo also shows a variant of this error.
+  - V9 also exceeded its pre-registered p95 latency threshold. The beta remains experimental; confirmation and a visible diff do not eliminate semantic errors.
 - **Evaluation method.** The two frozen test sets use AI-authored fictional inputs, independently blind-rated by two AI judges. Interface behavior was checked through macOS accessibility-API automation, including semantic elements, focus and traversal order.
 - The highlighted diff helps the user check but **does not guarantee the meaning is kept**.
 - **Not for high-risk use.** Do not use it for emergencies, medication or other high-risk messages.
 - **Full details:** [docs/HF_POST_23.md](docs/HF_POST_23.md), [docs/EVIDENCE_TABLE_23.md](docs/EVIDENCE_TABLE_23.md), and [acceptance report](OneVoiceMac/Beta23/evidence/final_20261214/ACCEPTANCE.md).
+
+## Beta.2 disclosure update (2026-12-17)
+
+The new build (2300.2) adds a short, accessible reminder directly above the compare-and-speak controls: “AI 可能改变原意。朗读前请核对上方将要说出的完整文字。” It does not change the frozen prompt, guard2, model, speech-confirmation logic, or evaluation results. The screenshots, demo and historical acceptance report below were recorded on build 2300.1; they are retained as historical evidence. The new build has a separate release record and [targeted engineering checks](OneVoiceMac/Beta23/evidence/reviewer_20261217/REVIEW_CHECK.md).
+
+![New confirmation reminder on the recorded wet-slippers failure (fixture replay, build 2300.2)](media/11_compare_warning_2300.2.png)
 
 ## Build and reproduce
 - **Offline checks** (no model needed): `PY=<python ≥ 3.10> ./repro/run_offline_checks_23.sh`
